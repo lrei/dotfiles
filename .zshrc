@@ -397,3 +397,9 @@ esac
 
 # Finally, show a fortune when we start the terminal
 # fortune
+# Docker CLI completions — Docker Desktop adds this dir, but it only exists on
+# machines that have it. Guard with an existence check (like PATH_ADD in
+# .zshenv) so this one .zshrc stays portable across all machines.
+[[ -d "$HOME/.docker/completions" ]] && fpath=("$HOME/.docker/completions" $fpath)
+autoload -Uz compinit
+compinit

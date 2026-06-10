@@ -16,6 +16,7 @@ typeset -ga PATH_ADD=(
   "$HOME/bin"          # personal scripts
   "$HOME/apps"         # personal apps
   "$HOME/.opencode/bin" # opencode
+  "$HOME/.bun/bin"     # bun
   "/usr/local/bin"     # macOS (Intel) Homebrew
   "/usr/local/sbin"     # macOS (Intel) Homebrew
 )
