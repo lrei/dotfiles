@@ -27,5 +27,5 @@ random_seed
 .env
 .envrc
 
-# OpenCode config now has its own repo
-.config/opencode/
+# OpenCode config is tracked by the agent-cfg repo (aconfig), not .cfg.
+# (Its own node_modules/package.json are excluded by ~/.config/opencode/.gitignore.)

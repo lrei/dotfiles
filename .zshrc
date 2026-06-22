@@ -314,6 +314,9 @@ alias prpj="python -m json.tool | pygmentize -O style=monokai -f console256 -l j
 # `config` replaces `git`
 alias config='git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 
+# Agent-tool configs bare repo (opencode, claude, codex, hermes)
+alias aconfig='git --git-dir=$HOME/.agent-cfg/ --work-tree=$HOME'
+
 # Editor aliases
 alias v="nvim"
 alias n="nvim"
