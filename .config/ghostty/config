@@ -4,9 +4,15 @@
 
 font-family = IosevkaTerm Nerd Font
 font-size = 16
-theme = "iTerm2 Dark Background"
-theme = "12-bit Rainbow"
-theme = "Apple System Colors"
+# theme = iTerm2 Dark Background
+# theme = 12-bit Rainbow
+# theme = Apple System Colors
+# theme = Symphonic
+# theme = Retro Legends 
+# theme = Paul Mille
+# theme = Monokai Remastered
+theme = Homebrew 
+theme = iTerm2 Default
 macos-titlebar-style = tabs
 confirm-close-surface = false
 
