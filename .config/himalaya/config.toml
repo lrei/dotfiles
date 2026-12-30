@@ -1,0 +1,25 @@
+# Himalaya 3.x — Google Workspace account (IMAP/SMTP + app password)
+# Secret: ~/.config/.secrets/himalaya (mode 600, never versioned), one per machine —
+# mint a separate Google app password per machine so revocation stays per-device.
+# This file is secret-free and tracked in ~/.cfg dotfiles (lrei/dotfiles).
+
+[accounts.luisrei]
+default = true
+email = "me@luisrei.com"
+
+# --- IMAP (read) ---
+imap.server = "imaps://imap.gmail.com:993"
+imap.sasl.plain.username = "me@luisrei.com"
+imap.sasl.plain.password.command = "tr -d '\\n' < ~/.config/.secrets/himalaya"
+
+# --- SMTP (send; inactive until used — no message is sent unless a send command is run) ---
+smtp.server = "smtps://smtp.gmail.com:465"
+smtp.sasl.plain.username = "me@luisrei.com"
+smtp.sasl.plain.password.command = "tr -d '\\n' < ~/.config/.secrets/himalaya"
+
+# Gmail special mailboxes
+mailbox.alias.inbox = "INBOX"
+mailbox.alias.sent = "[Gmail]/Sent Mail"
+mailbox.alias.drafts = "[Gmail]/Drafts"
+mailbox.alias.trash = "[Gmail]/Trash"
+mailbox.alias.archive = "[Gmail]/All Mail"
